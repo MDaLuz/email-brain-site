@@ -18,23 +18,26 @@
 <li>the number of unread messages;</li>
 <li>the sender, the subject, the short preview text and the folder of new messages, including those filed in spam or other tabs;</li>
 <li>the first 2,000 characters of a new message, to sort it;</li>
-<li>the sent mail folder, only to check whether the owner has written to a sender before or has replied to a message.</li>
+<li>the sent mail folder, to check whether the owner has written to a sender before or has replied to a message;</li>
+<li>when the owner asks for a draft: the message being answered, up to 10 earlier sent messages as a style example, and for a new email, messages exchanged with that recipient in the last 12 months, to find a customer number.</li>
 </ul>
 <p>It does not read attachments.</p>
 
 <h2>What it changes</h2>
-<p>When the owner presses a button, Email Brain archives a message, moves it to the inbox or marks it as read. A snoozed message is archived and returns to the inbox at the time the owner chose. It does not send, edit or delete mail.</p>
-<p>These buttons require permissions that are broader than this. Google's permission also allows sending mail and moving it to the trash. Microsoft's also allows editing and deleting mail. Email Brain does not use those abilities.</p>
+<p>When the owner presses a button, Email Brain archives a message, moves it to the inbox or marks it as read. A snoozed message is archived and returns to the inbox at the time the owner chose. It does not delete mail.</p>
+<p>When the owner asks for it, Email Brain writes a draft and shows it in full. It sends an email only when the owner presses Send under that text.</p>
+<p>These functions require permissions that are broader than this. Google's permission also allows moving mail to the trash. Microsoft's also allows editing and deleting mail. Email Brain does not use those abilities.</p>
 
 <h2>How it is used</h2>
-<p>The data is used only to notify the owner of important messages, to answer the owner's requests, to send one digest a day, to bring back snoozed messages and to suggest tasks. An AI model sorts messages into groups such as "action" or "newsletter". The model runs on Email Brain's own server, so this data is not sent to an outside AI service. Voice notes the owner sends are turned into text on the same server and are not stored there. Mail data is not used for advertising or to train AI models, and it is never sold.</p>
+<p>The data is used only to notify the owner of important messages, to answer the owner's requests, to send one digest a day, to bring back snoozed messages, to suggest tasks, and to draft and send emails the owner asks for. An AI model sorts messages into groups such as "action" or "newsletter". The sorting model runs on Email Brain's own server, so this data is not sent to an outside AI service. Drafts are written by a model on the same server. Voice notes the owner sends are turned into text on the same server and are not stored there. Mail data is not used for advertising or to train AI models, and it is never sold.</p>
 
 <h2>Where it goes</h2>
-<p>Senders, subjects, links to messages, unread counts and summaries of at most 12 words are sent through Telegram to the owner's private chat. Telegram keeps those chat messages under <a href="https://telegram.org/privacy">its own privacy policy</a>.</p>
+<p>Senders, subjects, links to messages, unread counts, summaries of at most 12 words and the text of requested drafts are sent through Telegram to the owner's private chat. Telegram keeps those chat messages under <a href="https://telegram.org/privacy">its own privacy policy</a>.</p>
+<p>Emails the owner sends go to their recipient through Gmail or Outlook. To find the public address of a business, its name is sent to web search engines.</p>
 <p>When the owner chooses to add a task, its title, its date and a link to the message are sent to the owner's account at Todoist, under <a href="https://doist.com/privacy">Todoist's privacy policy</a>. Mail data is not shared with anyone else.</p>
 
 <h2>What is stored</h2>
-<p>Email Brain runs on a private server hosted by Oracle Cloud in Frankfurt, Germany. The server stores the sender, subject, preview text, summary and message ID numbers of recent messages, the tasks, and a list of the changes made. Full message text is held in memory only while a message is sorted. Entries are deleted after 90 days, except for messages that are snoozed or linked to a task in Todoist. The server also stores the sign-in tokens that Google, Microsoft and Todoist issue, in files with restricted access. Passwords are never seen or stored.</p>
+<p>Email Brain runs on a private server hosted by Oracle Cloud in Frankfurt, Germany. The server stores the sender, subject, preview text, summary and message ID numbers of recent messages, the tasks, drafts and sent texts, the owner's address book, and a list of the changes made. Full message text is held in memory only while a message is sorted. Entries are deleted after 90 days, except for messages that are snoozed or linked to a task in Todoist, and the address book, which the owner can edit. The server also stores the sign-in tokens that Google, Microsoft and Todoist issue, in files with restricted access. Passwords are never seen or stored.</p>
 
 <h2>How to remove access</h2>
 <ul>
