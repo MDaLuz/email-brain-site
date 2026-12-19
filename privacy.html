@@ -10,7 +10,7 @@
 <body>
 <main>
 <h1>Privacy policy</h1>
-<p class="lead">Email Brain is a private mail assistant used by its owner. Last updated: 15 December 2026.</p>
+<p class="lead">Email Brain is a private mail assistant used by its owner. Last updated: 19 December 2026.</p>
 
 <h2>What it reads</h2>
 <p>With the account holder's permission, Email Brain reads the following from the Gmail and Outlook mailboxes:</p>
@@ -29,7 +29,7 @@
 <li>phone numbers the owner adds to his address book, typed or ticked from a contacts file he sends (the file itself is deleted right after reading), used to prepare WhatsApp messages that he opens and sends himself. Email Brain never sends or reads WhatsApp messages. Screenshots of WhatsApp chats he sends are read to draft a reply and are not stored unless he asks;</li>
 <li>from the owner's work calendar, through a calendar link shared with him: only the start and end times of busy periods, shown as "Busy (Althera)" and used for free times. Titles, places, attendees and notes are never read into Email Brain, stored or sent anywhere, and nothing is written to that calendar;</li>
 <li>booking confirmations (flights, trains, hotels, cars, ferries): the booking reference, places, times, address and passenger names, kept to show trips and remind the owner before them;</li>
-<li>receipts and bills: date, sender, subject, amount, due date and whether it is paid, kept in a table and in one Google Sheet that Email Brain creates in the owner's Google Drive and can see alone (it sees no other sheet);</li>
+<li>receipts and bills: date, sender, subject, amount, due date, whether it is paid, and the IBAN, name and address of the company to be paid (also read from the payment QR code), to warn the owner when a company's bank details change. They are kept in a table and in one Google Sheet that Email Brain creates in the owner's Google Drive and can see alone (it sees no other sheet);</li>
 <li>for the tax checklist: which kept documents and bills belong to which item; the tax pack zip is built and sent to the owner only after a tap;</li>
 <li>for newsletters: whether messages were opened, and the unsubscribe header. After the owner taps Unsubscribe, Email Brain sends the sender's one-click unsubscribe request (RFC 8058); it never opens other unsubscribe links;</li>
 <li>corrections the owner makes (a message marked important or not, a draft edited): a short note of the change, never the full text, to sort and write better. Rules and style changes apply only after the owner taps Yes or Apply;</li>
@@ -38,7 +38,7 @@
 </ul>
 
 <h2>What it changes</h2>
-<p>When the owner presses a button, Email Brain archives a message, moves it to the inbox or marks it as read. A snoozed message is archived and returns to the inbox at the time the owner chose. It does not delete mail.</p>
+<p>When the owner presses a button, Email Brain archives a message, moves it to the inbox or marks it as read. Newsletters are archived and marked as read without a button, unless the owner switches that off; each brief lists this, and the owner can undo it for 7 days. A snoozed message is archived and returns to the inbox at the time the owner chose. It does not delete mail.</p>
 <p>When the owner asks for it, or ahead of a brief for a reply that is due, Email Brain writes a draft. It shows the draft in full. It sends an email only when the owner presses Send under that text.</p>
 <p>These functions require permissions that are broader than this. Google's permission also allows moving mail to the trash. Microsoft's also allows editing and deleting mail. Email Brain does not use those abilities.</p>
 
@@ -52,10 +52,10 @@
 <p>When the owner chooses to add a task, its title, its date and a link to the message are sent to the owner's account at Todoist, under <a href="https://doist.com/privacy">Todoist's privacy policy</a>. Mail data is not shared with anyone else.</p>
 
 <h2>What is stored</h2>
-<p>Email Brain runs on a private server hosted by Oracle Cloud in Frankfurt, Germany. The server stores the sender, subject, preview text, a short summary with facts such as amounts and dates, and message ID numbers; attachments and the start of their text; notes and photos the owner sends; the tasks, drafts and sent texts; the owner's address book; and a list of the changes made. Full message text is held in memory only while a message is sorted or summarised, or a question is answered.</p>
+<p>Email Brain runs on a private server hosted by Oracle Cloud in Frankfurt, Germany. The server stores the sender, subject, preview text, a short summary with facts such as amounts and dates, and message ID numbers; attachments and the start of their text; notes and photos the owner sends; the tasks, drafts and sent texts; the owner's address book; the owner's own postal address and those he types for letters, with the text of these letters; and a list of the changes made. Full message text is held in memory only while a message is sorted or summarised, or a question is answered.</p>
 <p>Messages with something worth remembering (such as a request, a receipt, a date or an amount), filed documents and notes are kept until the owner deletes them or closes the service. A message deleted from the mailbox is removed when a search next finds it. Other entries are deleted after 90 days, except for messages that are snoozed or linked to a task in Todoist, and the address book, which the owner can edit.</p>
 <p>If the owner switches on backups, copies of the database and documents are encrypted on the server and then stored with Oracle Cloud. Only the owner holds the key. Newer copies replace older ones.</p>
-<p>The server also stores the sign-in tokens that Google, Microsoft and Todoist issue, in files with restricted access. Passwords are never seen or stored.</p>
+<p>The server also stores the sign-in tokens that Google, Microsoft and Todoist issue, in encrypted files with restricted access. Passwords are never seen or stored.</p>
 
 <h2>How to remove access</h2>
 <ul>
